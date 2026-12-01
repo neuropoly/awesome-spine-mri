@@ -57,6 +57,7 @@ Awesome list about open-source spine MRI dataset.
 | [**Lumbosacral SC Task fMRI**](https://openneuro.org/datasets/ds008803/versions/1.0.0) | 🟢 | Lumbosacral SC | 12 | T2w, BOLD fMRI | Motor / stretch / vibration fMRI | | | |
 | [**MPI-Leipzig Mind-Brain-Body**](https://openneuro.org/datasets/ds000221/versions/1.0.0) | 🟢 | Brain | 318 | MP2RAGE (qT1), rs-fMRI | Population / rs-fMRI | | | |
 | [**AutomatedZShimSpinalCord**](https://openneuro.org/datasets/ds004068/versions/1.0.3) | 🟢 | Spinal Cord | 48 | T2w, GRE-EPI, field maps | Z-shimming / fMRI methods | | | |
+| [**Spine fMRI 7T**](https://openneuro.org/datasets/ds007067/versions/4.0.0) | 🟢 | Spinal Cord | 14 | BOLD fMRI (7T) | 7T SC fMRI | | | |
 | [**Spine fMRI 7T 1mm vs 3mm**](https://openneuro.org/datasets/ds007932/versions/1.1.0) | 🟢 | Spinal Cord | 9 | BOLD fMRI (7T) | 7T fMRI resolution / EPI Seg | | | |
 | [**Lumbar Spine 3D Axial (AISSLab)**](https://data.mendeley.com/datasets/wjxkrkxhb8/1) | 🟢 | Lumbar | 500 | Axial 3D | Stenosis grading / Seg | | | |
 | [**SSMSpine**](https://github.com/jiasongchen/SSMSpine) | 🟢 | Lumbar | 12,500 synthetic images | Mid-sagittal (synthetic) | Synthetic / Instance Seg | | | |
